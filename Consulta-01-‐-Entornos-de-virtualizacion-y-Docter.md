@@ -4,7 +4,7 @@
 ¿Que es la virtualizacion en infromatica?
 La virtualización es una tecnología que permite crear distintos entornos virtuales simulados desde una sola máquina física. A través de este proceso, los especialistas en TI pueden utilizar sus inversiones anteriores y optimizar la capacidad total de la máquina física distribuyendo los recursos que tradicionalmente están vinculados al hardware en muchos entornos diferentes.
 
-[https://www.redhat.com/es/topics/virtualization/what-is-virtualization](url)
+[](https://www.redhat.com/es/topics/virtualization/what-is-virtualization)
 
 ¿Que es Docker y para que sirve?
 El término "Docker" se aplica a diferentes conceptos, entre los que se incluyen un proyecto de la comunidad open source y sus herramientas; Docker Inc., la principal empresa promotora del proyecto; y las herramientas que la empresa respalda formalmente. El hecho de que las tecnologías y la compañía compartan el mismo nombre puede ser confuso.
